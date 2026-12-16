@@ -1,0 +1,72 @@
+name: Bug Report
+description: Report unexpected behavior, window placement issues, or a crash in dd-anything.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **dd-anything**! Before filing, check the [Troubleshooting Guide](https://github.com/alpolinar/dd-anything/blob/main/docs/troubleshooting.md) for common Accessibility, macOS Spaces, and AeroSpace fixes.
+  - type: input
+    id: app_version
+    attributes:
+      label: dd-anything Version
+      description: Found in Settings → General → About (e.g., 0.1.0 (1)).
+      placeholder: "0.1.0 (1)"
+    validations:
+      required: false
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS Version & Mac Architecture
+      description: e.g., macOS 15.3 (Apple Silicon) or macOS 14.7 (Intel).
+      placeholder: "macOS 15.x (Apple Silicon)"
+    validations:
+      required: false
+  - type: dropdown
+    id: wm_setup
+    attributes:
+      label: Window Management Environment
+      options:
+        - Standard macOS (no tiling WM)
+        - Stage Manager enabled
+        - AeroSpace
+        - yabai
+        - Amethyst
+        - Other
+    validations:
+      required: false
+  - type: input
+    id: target_app
+    attributes:
+      label: Target App (if app-specific)
+      description: Which app was being summoned or grabbed? (e.g., Notes, Obsidian, kitty, Chrome)
+      placeholder: "Notes / Scratchpad"
+    validations:
+      required: false
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can this behavior be reproduced?
+      placeholder: |
+        1. Open...
+        2. Press shortcut...
+        3. Observe...
+    validations:
+      required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics Report (Optional)
+      description: |
+        You can export a privacy-safe report via **Settings → General → Export Diagnostics…** (`dd-anything-diagnostics-*.txt`), review its contents, and drag-and-drop it into this box. (It contains zero window titles, keystrokes, shortcuts, or user file paths, though it does list configured app bundle IDs and recent app logs.)
+    validations:
+      required: false
