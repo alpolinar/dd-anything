@@ -6,7 +6,8 @@
 
 ## Download & Install
 
-- **Latest Release:** [Download DDAnything-latest.dmg](https://downloads.dd-anything.app/DDAnything-latest.dmg) (signed & notarized Universal Binary for Apple Silicon and Intel, macOS 14.0+)
+- **Latest Release (v1.0.1):** [Download DDAnything-latest.dmg](https://downloads.dd-anything.app/DDAnything-latest.dmg) or versioned [DDAnything-1.0.1.dmg](https://downloads.dd-anything.app/DDAnything-1.0.1.dmg) (signed & notarized Universal Binary for Apple Silicon and Intel, macOS 14.0+, styled drag-to-Applications DMG)
+- **Trial & Licensing:** Full-featured **14-day free trial** (no account or credit card required), followed by a **one-time license** covering up to **3 Macs**, managed under **Settings → License** (with Polar Customer Portal device management and offline grace).
 - **Automatic Updates:** Powered by Sparkle 2 under **Settings → General → Software Updates** (supporting Stable and Beta channels).
 - **Release History:** See [CHANGELOG.md](CHANGELOG.md) and [GitHub Releases](https://github.com/alpolinar/dd-anything/releases).
 
@@ -37,18 +38,20 @@ Scratchpad shortcuts work out of the box, and during first-run setup you can add
 | `⌃⌥P` | Pin / unpin active drop-down window |
 | `⌃⌥1` – `⌃⌥0` | Toggle starter apps added during Quick Setup (customizable) |
 
-Click the **dd-anything** menu-bar icon and open **Settings** (`General`, `Apps`, `Scratchpad`, plus `Advanced` when revealed) to add apps, record custom shortcuts, tune screen placement, or adjust hide behavior.
+Click the **dd-anything** menu-bar icon and open **Settings** (`General`, `Apps`, `Scratchpad`, `License`, plus `Advanced` when revealed) to add apps, record custom shortcuts, tune screen placement, or adjust hide behavior.
 
 ## Permissions & Privacy
 
 - **Accessibility** *(required)*: macOS requires this permission so `dd-anything` can slide, resize, hide/minimize, and track your chosen windows—it never reads your screen or typing.
 - **Input Monitoring** *(optional)*: Only needed if you configure a double-tap modifier shortcut (`⌥⌥`, `⌃⌃`, `⌘⌘`, `⇧⇧`). When enabled, `dd-anything` watches only modifier tap timing and whether another key was pressed—never raw keycodes, typed text, or clicks.
 - **Screen Recording**: Never requested or used.
-- **Privacy-Safe Diagnostics**: Under **Settings → General → Diagnostics** (or the `?` menu in the menu-bar popover), **Export Diagnostics…** saves a plain-text `.txt` report of recent `dd-anything` logs, app/macOS versions, display bounds, and sanitized settings—never window titles, keystrokes, shortcuts, or user file paths—so you can review it before sharing.
+- **Privacy-Safe Diagnostics**: Under **Settings → General → Diagnostics** (or the `?` menu in the menu-bar popover), **Export Diagnostics…** saves a plain-text `.txt` report of recent `dd-anything` logs, app/macOS versions, display bounds, and sanitized settings—never window titles, keystrokes, shortcuts, license keys, or user file paths—so you can review it before sharing. License keys are also never logged or stored unmasked. You can also reach **Contact Support…** (`https://dd-anything.app/support`) directly alongside **Export Diagnostics…**.
 
 ## Documentation & Support
 
-- [Troubleshooting Guide](docs/troubleshooting.md) — Permissions, Spaces & Fullscreen behavior, Stage Manager, AeroSpace setup, and exporting diagnostics
+- [Website](https://dd-anything.app)
+- [Support Portal](https://dd-anything.app/support)
+- [Troubleshooting Guide](docs/troubleshooting.md) — Permissions, Spaces & Fullscreen behavior, Stage Manager, AeroSpace setup, licensing, updates, and exporting diagnostics
 - [Report a Bug](https://github.com/alpolinar/dd-anything/issues/new?template=bug_report.yml)
 - [Request a Feature](https://github.com/alpolinar/dd-anything/issues/new?template=feature_request.yml)
 - [Changelog](CHANGELOG.md)

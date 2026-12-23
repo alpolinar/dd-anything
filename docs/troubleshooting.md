@@ -14,6 +14,7 @@ Answers and quick fixes for common **dd-anything** setup and macOS behavior ques
 - Standard global shortcut chords (such as `⌃⌥Space`) use standard macOS hotkey APIs and **do not** require Input Monitoring permission.
 - **Input Monitoring** is only needed if you explicitly configure a **double-tap modifier** trigger (`⌥⌥`, `⌃⌃`, `⌘⌘`, or `⇧⇧`).
 - If a double-tap trigger stops responding, check **System Settings → Privacy & Security → Input Monitoring** and ensure **dd-anything** is enabled.
+- **Secure Input:** When a password field or secure app is active, macOS temporarily pauses global shortcuts until you finish typing. When this happens, **dd-anything** displays a Secure Input banner in the menu-bar popover.
 
 ## macOS Spaces & Native Fullscreen Spaces
 
@@ -33,7 +34,19 @@ Answers and quick fixes for common **dd-anything** setup and macOS behavior ques
 
 - Tiling window manager integration is **off by default** on standard macOS setups.
 - To configure **AeroSpace**, open **Settings → General → Advanced → Show Advanced / Window Managers** (this tab also appears automatically when AeroSpace is detected).
-- From the **Window Managers** tab, you can enable auto-floating for grabbed scratchpad windows, summon visors to your active workspace, and copy the recommended `aerospace.toml` rules.
+- From the **Advanced** tab, you can enable auto-floating for grabbed scratchpad windows, summon visors to your active workspace, and copy the recommended `aerospace.toml` rules.
+
+## Trial, Licensing & Managing Devices
+
+- **14-Day Free Trial & One-Time License:** **dd-anything** includes a full-featured 14-day free trial (no account or credit card required). After the trial, a one-time license covers up to **3 Macs** and can be activated under **Settings → License**.
+- **Moving a License to Another Mac:** Open **Settings → License** and click **Deactivate This Mac** to free a seat, or use **Manage Devices** to open the Polar Customer Portal and manage all activated Macs.
+- **Offline Grace:** If the licensing server cannot be reached, an already-activated Mac stays unlocked and re-verifies automatically once you are back online. You can also trigger a manual check with **Verify Now** in **Settings → License**.
+- **After a Trial Ends:** Even when a trial expires, **Settings**, license activation/deactivation, and **Export Diagnostics…** remain fully accessible.
+
+## Software Updates
+
+- **Automatic In-App Updates:** Open **Settings → General → Software Updates** to click **Check for Updates…**, manage automatic check/download preferences, or switch between **Stable** and **Beta** update channels (powered by Sparkle 2).
+- **Manual Download:** If you prefer to update manually, download the latest signed and notarized DMG from [DDAnything-latest.dmg](https://downloads.dd-anything.app/DDAnything-latest.dmg) and drag **DDAnything.app** into `/Applications`.
 
 ## Exporting Diagnostics for Bug Reports
 
@@ -44,3 +57,4 @@ If you run into unexpected window placement, Space-switching, or shortcut behavi
 3. **Review the file before sharing it publicly:**
    - The export **never** includes window titles, keystrokes, shortcuts, keycodes, license keys, or your macOS username/home paths.
    - It **does** include configured app bundle identifiers (e.g., `com.apple.Notes`), display geometry, sanitized settings, and recent `dd-anything` log lines—so inspect it first if you configure internal/work apps before attaching it to a public GitHub issue.
+4. For direct assistance (including licensing or installation questions), choose **Contact Support…** in **Settings → General → Diagnostics** or the `?` menu in the menu-bar popover to visit [dd-anything.app/support](https://dd-anything.app/support), or open a public GitHub issue.

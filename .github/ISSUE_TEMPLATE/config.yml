@@ -3,6 +3,9 @@ contact_links:
   - name: Troubleshooting Guide
     url: https://github.com/alpolinar/dd-anything/blob/main/docs/troubleshooting.md
     about: Check solutions for Accessibility permissions, Spaces, Stage Manager, and AeroSpace setup.
+  - name: Contact Support
+    url: https://dd-anything.app/support
+    about: Direct support for licensing, installation, or diagnostics questions.
   - name: dd-anything Website
     url: https://dd-anything.app
     about: Product overview, downloads, and release information.

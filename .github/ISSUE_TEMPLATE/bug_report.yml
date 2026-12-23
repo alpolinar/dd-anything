@@ -11,8 +11,8 @@ body:
     id: app_version
     attributes:
       label: dd-anything Version
-      description: Found in Settings → General → About (e.g., 0.1.0 (1)).
-      placeholder: "0.1.0 (1)"
+      description: Found in Settings → General → About (e.g., 1.0.1 (101)).
+      placeholder: "1.0.1 (101)"
     validations:
       required: false
   - type: input
@@ -67,6 +67,6 @@ body:
     attributes:
       label: Diagnostics Report (Optional)
       description: |
-        You can export a privacy-safe report via **Settings → General → Export Diagnostics…** (`dd-anything-diagnostics-*.txt`), review its contents, and drag-and-drop it into this box. (It contains zero window titles, keystrokes, shortcuts, or user file paths, though it does list configured app bundle IDs and recent app logs.)
+        You can export a privacy-safe report via **Settings → General → Diagnostics → Export Diagnostics…** (`dd-anything-diagnostics-*.txt`), review its contents, and drag-and-drop it into this box. (It contains zero window titles, keystrokes, shortcuts, license keys, or user file paths, though it does list configured app bundle IDs and recent app logs.)
     validations:
       required: false

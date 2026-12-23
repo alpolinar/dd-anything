@@ -5,33 +5,26 @@ All notable changes to **dd-anything** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
-
-### Added
-
-- **CDN Downloads & Automatic Updates (`https://downloads.dd-anything.app`)**: Powered direct release downloads (`DDAnything-latest.dmg`, `DDAnything-beta-latest.dmg`, and versioned archives) via Cloudflare R2 alongside Sparkle 2 automatic in-app updates supporting Stable and Beta channels.
-- **Styled Drag-to-Applications DMG Installer**: Added a styled Retina DMG installer with a custom volume icon and drag-to-`/Applications` layout.
-- **Sparkle 2 Auto-Updates (`Settings → General → Software Updates`)**: Integrated manual update checks, automatic check/download preferences, and Stable/Beta channel selection.
-
-## [0.1.0] - 2026-12-13
-
-### Added
-
-- **Native macOS 14+ Menu-Bar App**: Built with 100% public macOS APIs without disabling System Integrity Protection (SIP).
-- **Per-App Visors**: Summon and hide any configured macOS application as a drop-down visor (`Hide App` or `Minimize Window` dismiss strategies, optional auto-launch, and quick-setup starter presets).
-- **Ad-Hoc Scratchpad**: Grab any frontmost window (`⌃⌥G`), toggle it (`⌃⌥Space`), and pin/unpin it (`⌃⌥P`) with smart hide, tuck off-screen, and minimize modes plus automatic frame restoration on release or graceful app quit.
-- **Flexible Placement & Multi-Monitor Targeting**: Anchor visors to `top`, `bottom`, `left`, `right`, or `center` with customizable width/height ratios and margins; target either the active-window screen or the mouse-cursor screen.
-- **Smart Window Lifecycle & Ergonomics**: Smooth cross-monitor snapping, live manual resize memory, post-resize re-centering, drag-away detach, toggle hiding for externally activated visors, and debounced display/wake settling.
-- **Global Shortcuts & Interactive Recorder**: Standard global shortcut chords with zero Input Monitoring prompts, optional lazy modifier double-tap triggers (`⌥`, `⌃`, `⌘`, `⇧`), interactive shortcut capture with conflict detection, and CJK IME ASCII layout fallback.
-- **Native UI & Guided Onboarding**: Menu-bar popover with status feedback and app icons, multi-tab Settings window (`General`, `Apps`, `Scratchpad`, and optional `Advanced` / `Window Managers`), Launch at Login support, and guided Accessibility setup.
-- **Native macOS Spaces, Mission Control & Fullscreen Spaces**: Active-Space visibility tracking, sticky `Assign To → All Desktops` Space-switch preservation, contextual `Dismiss Mode` multi-Space guidance, Mission Control / App Exposé auto-hide, and smooth handling for native green-button Fullscreen Spaces with brief on-screen feedback.
-- **Stage Manager, Built-In Window Tiling & Notch Display Support**: Accurate active-stage tracking under Stage Manager, built-in macOS Window Tiling detach detection without overwriting saved resize ratios, and notch-safe screen clamping on built-in displays.
-- **Opt-In AeroSpace Coexistence**: Dormant on standard macOS setups; supports auto-floating grabbed scratchpad windows, summoning visors to the active workspace, and copying recommended `aerospace.toml` rules.
-- **Portable Configuration**: Atomic `config.json` persistence with `$XDG_CONFIG_HOME`, `~/.config/dd-anything`, and `~/Library/Application Support/dd-anything` lookup precedence plus automatic corrupt-file backup recovery.
+## [1.0.1] - 2026-12-22
 
 ### Fixed
 
-- **Dock Minimize Window Sizing**: Prevented `Minimize Window` and scratchpad minimize dismissal from collapsing windows to a tiny sliver in the Dock, and improved multi-Space restore settling.
-- **Multi-Desktop Sticky Visor Focus-Loss**: Prevented sticky (`Assign To → All Desktops`) visors from falsely auto-hiding when switching Spaces.
+- Fixed multi-monitor **left** and **right** screen-edge visor summons getting stuck as a narrow sliver and timing out for terminals (such as kitty) and other narrow-capable apps when unrolling along a shared monitor seam.
+- Added character-cell rounding headroom to collapsed size-unroll animation bounds and prevented apps with larger minimum window sizes from bleeding across adjacent monitor edges during right- and bottom-edge transitions.
 
-[0.1.0]: https://github.com/alpolinar/dd-anything/releases/tag/v0.1.0
+## [1.0.0] - 2026-12-22
+
+Initial public release of **dd-anything** for macOS 14+ (Universal Binary for Apple Silicon & Intel).
+
+### Added
+
+- **Drop-Down Apps**: Summon and hide any macOS application as a drop-down window via global shortcuts or optional modifier double-taps (`⌥`, `⌃`, `⌘`, `⇧`), with auto-launch support, 1-click starter app presets during onboarding (`⌃⌥1`–`⌃⌥0`, up to 10 shortcut-bound apps plus unlimited menu-bar launching), and `Hide App` or `Minimize Window` dismiss modes.
+- **Temporary Scratchpad**: Grab any active window (`⌃⌥G`), toggle it (`⌃⌥Space`), or pin/unpin it (`⌃⌥P`) with **Smart Hide**, **Tuck Off-Screen**, and **Minimize to Dock** modes, plus automatic window position and size restoration on release or app quit.
+- **Flexible Placement & Multi-Monitor Support**: Snap windows to `top`, `bottom`, `left`, `right`, or `center` with customizable width, height, and margins on either the active-window screen or the mouse-cursor screen, with manual resize memory, drag-away detach, and smooth display/wake adaptation.
+- **Native macOS Integration**: Built with 100% public macOS APIs (non-SIP) with support for macOS Spaces, Mission Control and App Exposé, Fullscreen Space feedback, Stage Manager, macOS built-in Window Tiling, notch displays, interactive shortcut recording (including CJK IME layout fallback), and Launch at Login.
+- **Privacy-First Permissions & Diagnostics**: Standard global shortcuts require no Input Monitoring permission (requested only if you enable a double-tap shortcut), Screen Recording is never requested, and **Export Diagnostics…** creates a reviewable plain-text report with zero window titles, keystrokes, or user paths alongside direct support routing at `https://dd-anything.app/support`.
+- **Optional AeroSpace Integration**: Completely dormant on standard macOS; opt-in **AeroSpace** coexistence (auto-floating grabbed windows, active-workspace summoning, and copyable `aerospace.toml` rules) under a progressively disclosed **Advanced** Settings tab.
+- **14-Day Free Trial, One-Time Licensing & Auto-Updates**: Full-featured 14-day free trial with Polar.sh one-time license activation and Customer Portal device management, a signed and notarized drag-to-Applications DMG installer, and Sparkle 2 automatic updates (Stable & Beta channels).
+
+[1.0.1]: https://github.com/alpolinar/dd-anything/releases/tag/v1.0.1
+[1.0.0]: https://github.com/alpolinar/dd-anything/releases/tag/v1.0.0
