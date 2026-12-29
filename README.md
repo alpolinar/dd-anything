@@ -6,7 +6,7 @@
 
 ## Download & Install
 
-- **Latest Release (v1.0.1):** [Download DDAnything-latest.dmg](https://downloads.dd-anything.app/DDAnything-latest.dmg) or versioned [DDAnything-1.0.1.dmg](https://downloads.dd-anything.app/DDAnything-1.0.1.dmg) (signed & notarized Universal Binary for Apple Silicon and Intel, macOS 14.0+, styled drag-to-Applications DMG)
+- **Latest Release (v1.0.2):** [Download DDAnything-latest.dmg](https://downloads.dd-anything.app/DDAnything-latest.dmg) or versioned [DDAnything-1.0.2.dmg](https://downloads.dd-anything.app/DDAnything-1.0.2.dmg) (signed & notarized Universal Binary for Apple Silicon and Intel, macOS 14.0+, styled drag-to-Applications DMG)
 - **Trial & Licensing:** Full-featured **14-day free trial** (no account or credit card required), followed by a **one-time license** covering up to **3 Macs**, managed under **Settings → License** (with Polar Customer Portal device management and offline grace).
 - **Automatic Updates:** Powered by Sparkle 2 under **Settings → General → Software Updates** (supporting Stable and Beta channels).
 - **Release History:** See [CHANGELOG.md](CHANGELOG.md) and [GitHub Releases](https://github.com/alpolinar/dd-anything/releases).

@@ -5,6 +5,13 @@ All notable changes to **dd-anything** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-27
+
+### Fixed
+
+- **Settings & Utility Windows on Active Space**: Settings, Onboarding, and Trial Ended windows now open and migrate reliably onto the active macOS Desktop Space and invocation display—preserving same-display position and centering when invoked on another display—without switching Spaces or interfering with global visor hotkeys.
+- **Focus Restoration Accuracy**: Fixed stale focus restoration after Dock, Spotlight, Exposé, and missed-activation interactions so dismissing a visor no longer jumps focus back to an unrelated window.
+
 ## [1.0.1] - 2026-12-22
 
 ### Fixed
@@ -26,5 +33,6 @@ Initial public release of **dd-anything** for macOS 14+ (Universal Binary for Ap
 - **Optional AeroSpace Integration**: Completely dormant on standard macOS; opt-in **AeroSpace** coexistence (auto-floating grabbed windows, active-workspace summoning, and copyable `aerospace.toml` rules) under a progressively disclosed **Advanced** Settings tab.
 - **14-Day Free Trial, One-Time Licensing & Auto-Updates**: Full-featured 14-day free trial with Polar.sh one-time license activation and Customer Portal device management, a signed and notarized drag-to-Applications DMG installer, and Sparkle 2 automatic updates (Stable & Beta channels).
 
+[1.0.2]: https://github.com/alpolinar/dd-anything/releases/tag/v1.0.2
 [1.0.1]: https://github.com/alpolinar/dd-anything/releases/tag/v1.0.1
 [1.0.0]: https://github.com/alpolinar/dd-anything/releases/tag/v1.0.0
