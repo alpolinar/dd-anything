@@ -11,8 +11,8 @@ body:
     id: app_version
     attributes:
       label: dd-anything Version
-      description: Found in Settings → General → About (e.g., 1.0.3 (103)).
-      placeholder: "1.0.3 (103)"
+      description: Found in Settings → General → About (e.g., 1.0.4 (107)).
+      placeholder: "1.0.4 (107)"
     validations:
       required: false
   - type: input
