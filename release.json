@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "build": "102",
-  "releaseDate": "2026-12-27",
+  "version": "1.0.3",
+  "build": "103",
+  "releaseDate": "2026-12-30",
   "minimumMacOS": "14.0",
-  "dmgSha256": "ded0f73f9194a139b7ec9c1c74488d874697a23bf2170f048d53cc7f12c91c4f",
+  "dmgSha256": "7aa6241f8031d5443d6bc7624a66ebf7118e31f86d8c77d9a09d206d7176e88b",
   "configSchemaVersion": 1,
   "trialDays": 14,
   "maxSeats": 3
